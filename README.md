@@ -44,8 +44,9 @@ I enjoy learning new technologies, solving problems, and creating meaningful dig
 
 ## 📬 Contact
 
-- GitHub: [Your GitHub Profile](https://github.com/rakibul875)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/rakibul-islam-ashik)
+- GitHub: [GitHub Profile](https://github.com/rakibul875)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/rakibul-islam-ashik)
+- Portfolio: [Portfolio](https://rakibul875.vercel.app)
 
 ---
 
