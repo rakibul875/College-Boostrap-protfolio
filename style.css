@@ -19,7 +19,7 @@ body {
   font-family: "Poppins", sans-serif;
   background-color: var(--bg-white);
   color: var(--text-dark);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .text-primary-custom {
@@ -133,7 +133,7 @@ body {
   padding-bottom: 4.5rem;
 }
 
-.hero-slide-container > .row {
+.hero-slide-container>.row {
   width: 100%;
 }
 
@@ -180,6 +180,7 @@ body {
     opacity: 0;
     transform: translateY(18px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -247,10 +248,12 @@ body {
 }
 
 @keyframes floatImage {
+
   0%,
   100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-14px);
   }
@@ -343,25 +346,35 @@ body {
   }
 }
 
-/* Respect reduced motion preferences */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+/* ========================
+   Shared Section & Card Styles
+========================= */
+.about-section,
+.skills-section,
+.education-section,
+.projects-section,
+.contact-section {
+  padding: 5rem 0;
+  scroll-margin-top: 76px;
+}
 
-  .hero-image-wrapper,
-  .carousel-item.active .hero-content {
-    animation: none;
-  }
+.skill-category-card,
+.education-card,
+.project-card,
+.contact-info-card,
+.contact-form-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 /* ========================
-   3. Skills Section
+   4. Skills Section
 ========================= */
 .skills-section {
   background-color: #f8fafc;
-  padding: 5rem 0;
-  scroll-margin-top: 76px;
 }
 
 .section-title {
@@ -376,14 +389,6 @@ body {
   color: var(--text-muted);
   max-width: 560px;
   line-height: 1.7;
-}
-
-.skill-category-card {
-  background-color: var(--bg-white);
-  border: 1px solid var(--border-color);
-  border-radius: 16px;
-  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .skill-category-card:hover {
@@ -455,13 +460,11 @@ body {
 }
 
 /* ========================
-   About Section
+   3. About Section
 ========================= */
 .about-section {
   background-color: var(--bg-white);
   border-top: 1px solid var(--border-color);
-  padding: 5rem 0;
-  scroll-margin-top: 76px;
 }
 
 .about-image-frame {
@@ -524,31 +527,19 @@ body {
     opacity: 0;
     transform: translateY(16px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .about-fade-in {
-    animation: none;
-  }
-
-  .about-image-frame,
-  .about-image {
-    transition: none;
-  }
-}
-
 /* ========================
-   4. Education Section
+   5. Education Section
 ========================= */
 .education-section {
   background-color: var(--bg-white);
   border-top: 1px solid var(--border-color);
-  padding: 5rem 0;
-  scroll-margin-top: 76px;
 }
 
 .education-timeline {
@@ -597,14 +588,6 @@ body {
 .education-timeline-item:hover .timeline-icon {
   transform: scale(1.08);
   box-shadow: 0 0 0 8px #dbeafe;
-}
-
-.education-card {
-  background-color: var(--bg-white);
-  border: 1px solid var(--border-color);
-  border-radius: 16px;
-  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .education-card:hover {
@@ -659,22 +642,15 @@ body {
 }
 
 /* ========================
-   5. Projects Section
+   6. Projects Section
 ========================= */
 .projects-section {
   background-color: #f8fafc;
   border-top: 1px solid var(--border-color);
-  padding: 5rem 0;
-  scroll-margin-top: 76px;
 }
 
 .project-card {
-  background-color: var(--bg-white);
-  border: 1px solid var(--border-color);
-  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .project-card:hover {
@@ -731,22 +707,11 @@ body {
 }
 
 /* ========================
-   6. Contact Section
+   7. Contact Section
 ========================= */
 .contact-section {
   background-color: var(--bg-white);
   border-top: 1px solid var(--border-color);
-  padding: 5rem 0;
-  scroll-margin-top: 76px;
-}
-
-.contact-info-card,
-.contact-form-card {
-  background-color: var(--bg-white);
-  border: 1px solid var(--border-color);
-  border-radius: 16px;
-  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .contact-info-card:hover,
@@ -820,4 +785,66 @@ a.contact-value:hover {
   background-color: var(--bg-white);
   border-color: var(--primary-color);
   box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+/* ========================
+   8. Footer Section
+========================= */
+.footer-section {
+  background-color: #f8fafc;
+  border-top: 1px solid var(--border-color);
+  padding: 3.5rem 0 2rem;
+}
+
+.footer-brand {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  letter-spacing: -0.3px;
+}
+
+.footer-role {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.footer-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  padding: 0.4rem 0.65rem;
+  transition: color 0.25s ease;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+  color: var(--primary-color);
+}
+
+.footer-divider {
+  border-color: var(--border-color);
+  opacity: 1;
+}
+
+.footer-copy {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-image-wrapper,
+  .carousel-item.active .hero-content,
+  .about-fade-in {
+    animation: none;
+  }
+
+  .about-image-frame,
+  .about-image {
+    transition: none;
+  }
 }

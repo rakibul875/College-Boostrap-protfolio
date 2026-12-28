@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // 1. Add subtle shadow to navbar when scrolling
   function handleNavbarScroll() {
+    if (!navbar) return;
     if (window.scrollY > 20) {
       navbar.classList.add("scrolled");
     } else {
@@ -14,8 +15,36 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  window.addEventListener("scroll", handleNavbarScroll);
+  // Update active navbar link automatically while scrolling
+  const sections = document.querySelectorAll("header[id], section[id]");
+
+  function updateActiveNavLink() {
+    const scrollPosition = window.scrollY + 120;
+    let currentId = "home";
+
+    sections.forEach(function (section) {
+      if (scrollPosition >= section.offsetTop) {
+        currentId = section.getAttribute("id");
+      }
+    });
+
+    navLinks.forEach(function (link) {
+      const isMatch = link.getAttribute("href") === "#" + currentId;
+      link.classList.toggle("active", isMatch);
+      if (isMatch) {
+        link.setAttribute("aria-current", "page");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", function () {
+    handleNavbarScroll();
+    updateActiveNavLink();
+  });
   handleNavbarScroll();
+  updateActiveNavLink();
 
   // 2. Smooth scrolling & auto-close mobile menu when clicking a nav link
   const allAnchorLinks = document.querySelectorAll('a[href^="#"]');
