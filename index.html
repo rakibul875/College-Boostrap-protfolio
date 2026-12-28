@@ -3,20 +3,403 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bootstrap demo</title>
+    <title>Rakibul Islam Ashik | Full Stack Developer</title>
+
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS CDN -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
       crossorigin="anonymous"
     />
+
+    <!-- Bootstrap Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Hello, world!</h1>
+    <!-- ========================
+         1. Navbar Section
+    ========================= -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top custom-navbar"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <!-- Brand Name -->
+        <a class="navbar-brand fw-bold" href="#home">
+          Rakibul<span class="text-primary-custom">.</span>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapsible Navigation Menu -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Contact Me Button -->
+          <div class="d-flex mt-2 mt-lg-0">
+            <a href="#contact" class="btn btn-primary-custom px-4 py-2">
+              Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ========================
+         2. Hero / Banner Section
+    ========================= -->
+    <header id="home" class="hero-section">
+      <div
+        id="heroCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+        data-bs-interval="4500"
+        data-bs-pause="hover"
+      >
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators hero-indicators">
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+
+        <!-- Carousel Slides -->
+        <div class="carousel-inner">
+          <!-- Slide 1: Main Introduction -->
+          <div class="carousel-item active">
+            <div class="container hero-slide-container">
+              <div class="row align-items-center g-5">
+                <!-- Left Column: Text Content -->
+                <div class="col-lg-6 hero-content text-center text-lg-start">
+                  <p class="hero-greeting mb-2">Hello, I'm</p>
+                  <h1 class="hero-title mb-2">Rakibul Islam Ashik</h1>
+                  <h2 class="hero-subtitle mb-3">
+                    Passionate Full Stack Developer
+                  </h2>
+                  <p class="hero-description mx-auto mx-lg-0 mb-4">
+                    I design and build clean, responsive, and user-friendly web
+                    applications that turn real-world ideas into smooth digital
+                    experiences.
+                  </p>
+
+                  <!-- Action Buttons -->
+                  <div
+                    class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mb-4"
+                  >
+                    <a href="#projects" class="btn btn-primary-custom btn-lg px-4">
+                      View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-outline-custom btn-lg px-4">
+                      Contact Me
+                    </a>
+                  </div>
+
+                  <!-- Social Icons -->
+                  <div
+                    class="social-links d-flex gap-3 justify-content-center justify-content-lg-start"
+                  >
+                    <!-- Replace # with your actual profile URLs -->
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="GitHub"
+                    >
+                      <i class="bi bi-github"></i>
+                    </a>
+                    <a
+                      href="https://www.linkedin.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="LinkedIn"
+                    >
+                      <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a
+                      href="https://www.facebook.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="Facebook"
+                    >
+                      <i class="bi bi-facebook"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Right Column: Profile Image -->
+                <div class="col-lg-6 text-center">
+                  <div class="hero-image-wrapper">
+                    <div class="hero-image-ring">
+                      <img
+                        src="assets/image/Ashik.jpg"
+                        alt="Rakibul Islam Ashik portrait"
+                        class="hero-image rounded-circle"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: Frontend Craft -->
+          <div class="carousel-item">
+            <div class="container hero-slide-container">
+              <div class="row align-items-center g-5">
+                <!-- Left Column: Text Content -->
+                <div class="col-lg-6 hero-content text-center text-lg-start">
+                  <p class="hero-greeting mb-2">Hello, I'm</p>
+                  <h2 class="hero-title mb-2">Modern Web Interfaces</h2>
+                  <h3 class="hero-subtitle mb-3">
+                    Responsive Frontend &amp; Clean UI
+                  </h3>
+                  <p class="hero-description mx-auto mx-lg-0 mb-4">
+                    Focused on crafting mobile-first layouts with HTML5, CSS3,
+                    Bootstrap 5, and Vanilla JavaScript for fast and accessible
+                    user experiences.
+                  </p>
+
+                  <!-- Action Buttons -->
+                  <div
+                    class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mb-4"
+                  >
+                    <a href="#projects" class="btn btn-primary-custom btn-lg px-4">
+                      View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-outline-custom btn-lg px-4">
+                      Contact Me
+                    </a>
+                  </div>
+
+                  <!-- Social Icons -->
+                  <div
+                    class="social-links d-flex gap-3 justify-content-center justify-content-lg-start"
+                  >
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="GitHub"
+                    >
+                      <i class="bi bi-github"></i>
+                    </a>
+                    <a
+                      href="https://www.linkedin.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="LinkedIn"
+                    >
+                      <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a
+                      href="https://www.facebook.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="Facebook"
+                    >
+                      <i class="bi bi-facebook"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Right Column: Profile Image -->
+                <div class="col-lg-6 text-center">
+                  <div class="hero-image-wrapper">
+                    <div class="hero-image-ring ring-alt-1">
+                      <img
+                        src="assets/image/Ashik.jpg"
+                        alt="Rakibul Islam Ashik portrait"
+                        class="hero-image rounded-4"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: Full Stack Development -->
+          <div class="carousel-item">
+            <div class="container hero-slide-container">
+              <div class="row align-items-center g-5">
+                <!-- Left Column: Text Content -->
+                <div class="col-lg-6 hero-content text-center text-lg-start">
+                  <p class="hero-greeting mb-2">Hello, I'm</p>
+                  <h2 class="hero-title mb-2">Scalable Full Stack Apps</h2>
+                  <h3 class="hero-subtitle mb-3">
+                    From Concept to Complete Solution
+                  </h3>
+                  <p class="hero-description mx-auto mx-lg-0 mb-4">
+                    Combining thoughtful interface design with reliable backend
+                    logic to deliver maintainable, high-performing web projects
+                    ready for real users.
+                  </p>
+
+                  <!-- Action Buttons -->
+                  <div
+                    class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start mb-4"
+                  >
+                    <a href="#projects" class="btn btn-primary-custom btn-lg px-4">
+                      View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-outline-custom btn-lg px-4">
+                      Contact Me
+                    </a>
+                  </div>
+
+                  <!-- Social Icons -->
+                  <div
+                    class="social-links d-flex gap-3 justify-content-center justify-content-lg-start"
+                  >
+                    <a
+                      href="https://github.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="GitHub"
+                    >
+                      <i class="bi bi-github"></i>
+                    </a>
+                    <a
+                      href="https://www.linkedin.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="LinkedIn"
+                    >
+                      <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a
+                      href="https://www.facebook.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-icon"
+                      aria-label="Facebook"
+                    >
+                      <i class="bi bi-facebook"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Right Column: Profile Image -->
+                <div class="col-lg-6 text-center">
+                  <div class="hero-image-wrapper">
+                    <div class="hero-image-ring ring-alt-2">
+                      <img
+                        src="assets/image/Ashik.jpg"
+                        alt="Rakibul Islam Ashik portrait"
+                        class="hero-image rounded-circle"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Prev/Next Controls -->
+        <button
+          class="carousel-control-prev hero-control"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="prev"
+          aria-label="Previous slide"
+        >
+          <span class="hero-control-icon" aria-hidden="true">
+            <i class="bi bi-chevron-left"></i>
+          </span>
+        </button>
+        <button
+          class="carousel-control-next hero-control"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="next"
+          aria-label="Next slide"
+        >
+          <span class="hero-control-icon" aria-hidden="true">
+            <i class="bi bi-chevron-right"></i>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Bootstrap 5.3 JS Bundle CDN -->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
   </body>
 </html>
