@@ -907,6 +907,184 @@
       </div>
     </section>
 
+    <!-- ========================
+         6. Contact Section
+    ========================= -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+          <h2 class="section-title mb-2">
+            Get In <span class="text-primary-custom">Touch</span>
+          </h2>
+          <p class="section-subtitle mx-auto mb-0">
+            Feel free to contact me for any project or collaboration.
+          </p>
+        </div>
+
+        <!-- Two-Column Contact Layout -->
+        <div class="row g-4 align-items-stretch">
+          <!-- Left Column: Contact Information -->
+          <div class="col-lg-5">
+            <div class="card h-100 contact-info-card">
+              <div class="card-body p-4 p-md-5">
+                <h3 class="contact-card-title mb-4">Contact Information</h3>
+
+                <!-- Replace placeholder values with your real contact details -->
+                <div class="d-flex flex-column gap-4">
+                  <div class="contact-info-item d-flex align-items-start gap-3">
+                    <div class="contact-icon-box" aria-hidden="true">
+                      <i class="bi bi-envelope-fill"></i>
+                    </div>
+                    <div>
+                      <p class="contact-label mb-1">Email</p>
+                      <a href="mailto:your-email@example.com" class="contact-value">
+                        [Your Email]
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item d-flex align-items-start gap-3">
+                    <div class="contact-icon-box" aria-hidden="true">
+                      <i class="bi bi-telephone-fill"></i>
+                    </div>
+                    <div>
+                      <p class="contact-label mb-1">Phone</p>
+                      <a href="tel:+" class="contact-value">[Your Phone Number]</a>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item d-flex align-items-start gap-3">
+                    <div class="contact-icon-box" aria-hidden="true">
+                      <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <div>
+                      <p class="contact-label mb-1">Location</p>
+                      <p class="contact-value mb-0">Sherpur, Bangladesh.</p>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item d-flex align-items-start gap-3">
+                    <div class="contact-icon-box" aria-hidden="true">
+                      <i class="bi bi-github"></i>
+                    </div>
+                    <div>
+                      <p class="contact-label mb-1">GitHub</p>
+                      <a
+                        href="https://github.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-value"
+                      >
+                        [Your GitHub URL]
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item d-flex align-items-start gap-3">
+                    <div class="contact-icon-box" aria-hidden="true">
+                      <i class="bi bi-linkedin"></i>
+                    </div>
+                    <div>
+                      <p class="contact-label mb-1">LinkedIn</p>
+                      <a
+                        href="https://www.linkedin.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-value"
+                      >
+                        [Your LinkedIn URL]
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Contact Form -->
+          <div class="col-lg-7">
+            <div class="card h-100 contact-form-card">
+              <div class="card-body p-4 p-md-5">
+                <h3 class="contact-card-title mb-4">Send Me a Message</h3>
+
+                <form id="contactForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="contactName" class="form-label contact-form-label">
+                        Your Name
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control contact-input"
+                        id="contactName"
+                        placeholder="Enter your name"
+                        required
+                      />
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="contactEmail" class="form-label contact-form-label">
+                        Your Email
+                      </label>
+                      <input
+                        type="email"
+                        class="form-control contact-input"
+                        id="contactEmail"
+                        placeholder="Enter your email"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Please enter a valid email address.
+                      </div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="contactSubject" class="form-label contact-form-label">
+                        Subject
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control contact-input"
+                        id="contactSubject"
+                        placeholder="Enter subject"
+                        required
+                      />
+                      <div class="invalid-feedback">Please enter a subject.</div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="contactMessage" class="form-label contact-form-label">
+                        Your Message
+                      </label>
+                      <textarea
+                        class="form-control contact-input"
+                        id="contactMessage"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                      ></textarea>
+                      <div class="invalid-feedback">Please enter your message.</div>
+                    </div>
+
+                    <div class="col-12 mt-4">
+                      <button
+                        type="submit"
+                        class="btn btn-primary-custom btn-lg px-4"
+                      >
+                        <i class="bi bi-send me-2" aria-hidden="true"></i>Send Message
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Bootstrap 5.3 JS Bundle CDN -->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"

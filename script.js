@@ -65,4 +65,38 @@ document.addEventListener("DOMContentLoaded", function () {
       wrap: true,
     });
   }
+
+  // 5. Handle Contact Form Validation & Static Alert Submission
+  const contactForm = document.getElementById("contactForm");
+
+  if (contactForm) {
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const nameInput = document.getElementById("contactName");
+      const emailInput = document.getElementById("contactEmail");
+      const subjectInput = document.getElementById("contactSubject");
+      const messageInput = document.getElementById("contactMessage");
+
+      // Trim whitespace so spaces-only input is treated as empty
+      nameInput.value = nameInput.value.trim();
+      emailInput.value = emailInput.value.trim();
+      subjectInput.value = subjectInput.value.trim();
+      messageInput.value = messageInput.value.trim();
+
+      if (!contactForm.checkValidity()) {
+        contactForm.classList.add("was-validated");
+        return;
+      }
+
+      alert(
+        "Thank you, " +
+          nameInput.value +
+          "! Your message has been received (demo form - no backend connected)."
+      );
+
+      contactForm.reset();
+      contactForm.classList.remove("was-validated");
+    });
+  }
 });

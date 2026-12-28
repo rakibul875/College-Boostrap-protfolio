@@ -729,3 +729,95 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+/* ========================
+   6. Contact Section
+========================= */
+.contact-section {
+  background-color: var(--bg-white);
+  border-top: 1px solid var(--border-color);
+  padding: 5rem 0;
+  scroll-margin-top: 76px;
+}
+
+.contact-info-card,
+.contact-form-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-info-card:hover,
+.contact-form-card:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.08);
+}
+
+.contact-card-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.contact-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: var(--primary-light);
+  color: var(--primary-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.contact-info-item:hover .contact-icon-box {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+.contact-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.contact-value {
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  text-decoration: none;
+  word-break: break-word;
+  transition: color 0.25s ease;
+}
+
+a.contact-value:hover {
+  color: var(--primary-color);
+}
+
+.contact-form-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.contact-input {
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 0.7rem 0.95rem;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background-color: #f8fafc;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.contact-input:focus {
+  background-color: var(--bg-white);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
