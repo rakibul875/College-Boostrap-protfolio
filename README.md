@@ -5,6 +5,7 @@ A simple, modern, and responsive personal portfolio website showcasing my skills
 ## 🌐 Live Website
 
 [Visit My Portfolio](https://collage-boostrap-protfolio.vercel.app)
+[Project2](https://collage-project-use-boostrap.vercel.app)
 
 ## ✨ Features
 
